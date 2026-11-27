@@ -2,7 +2,7 @@
 
 Repositori sumber disertasi: *Anteseden Pengungkapan Tata Kelola AI pada Perbankan di Lima Negara ASEAN*.
 
-Isi: 228 berkas, 118 di antaranya dikutip di Proposal rev15.
+Isi: 229 berkas, 118 di antaranya dikutip di Proposal rev15.
 Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, BId---x1, BExp---x2, RCom---x3, Mod---z, control, Teori-Legitimasi-Media-Exposure, Narsum, dan Bahan-jurnal. Berkas ganda antarfolder disimpan sekali saja. Repo lama tidak diubah.
 
 ## Cara membaca
@@ -42,6 +42,7 @@ Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, B
 |---|---|
 | Proposal_Disertasi_Bab_I-III_Tata_Kelola_AI_rev15.docx | Naskah induk (fix) |
 | Proposal_Disertasi_Bab_I-III_Tata_Kelola_AI_rev15.pdf | Naskah induk (fix) |
+| Lembar_Kerja_Riset_Doktoral_Terisi_rev3.docx | Lembar kerja panduan riset doktoral, diselaraskan dengan proposal rev15 |
 
 ### 00_Pedoman_dan_Panduan
 
