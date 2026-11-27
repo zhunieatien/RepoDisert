@@ -2,7 +2,7 @@
 
 Repositori sumber disertasi: *Anteseden Pengungkapan Tata Kelola AI pada Perbankan di Lima Negara ASEAN*.
 
-Isi: 228 berkas, 117 di antaranya dikutip di Proposal rev15.
+Isi: 228 berkas, 118 di antaranya dikutip di Proposal rev15.
 Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, BId---x1, BExp---x2, RCom---x3, Mod---z, control, Teori-Legitimasi-Media-Exposure, Narsum, dan Bahan-jurnal. Berkas ganda antarfolder disimpan sekali saja. Repo lama tidak diubah.
 
 ## Cara membaca
@@ -115,7 +115,7 @@ Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, B
 | Bonsón et al. - 2021 - Artificial Intelligence Disclosure in the Annual Reports of Spanish IBEX-35 Companies (2018–2019).pdf | Tidak dikutip di rev14 |
 | Dalia Hussein Elsayed - disert.pdf | Dikutip rev14: (Elsayed & Ahmed, 2025) |
 | Denis cormier - disert.pdf | Dikutip rev14: (Cormier et al., 2010) |
-| Divya Anantharaman.pdf | Tidak dikutip di rev14 |
+| Divya Anantharaman - disert.pdf | Dikutip rev15: (Anantharaman & Rozario, in press) |
 | Eleni Lioliou - disert.pdf | Dikutip rev14: (Lioliou et al., 2026) |
 | Emmanouil Papagiannidis - Trustworthy AI Governance - disert.pdf | Dikutip rev14: (Papagiannidis et al., 2025) |
 | Enrique Bonsón and Michaela Bednárová - disert.pdf | Dikutip rev14: (Bonsón & Bednárová, 2022) |
