@@ -2,12 +2,12 @@
 
 Repositori sumber disertasi: *Anteseden Pengungkapan Tata Kelola AI pada Perbankan di Lima Negara ASEAN*.
 
-Isi: 228 berkas, 118 di antaranya dikutip di Proposal rev14.
+Isi: 228 berkas, 117 di antaranya dikutip di Proposal rev15.
 Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, BId---x1, BExp---x2, RCom---x3, Mod---z, control, Teori-Legitimasi-Media-Exposure, Narsum, dan Bahan-jurnal. Berkas ganda antarfolder disimpan sekali saja. Repo lama tidak diubah.
 
 ## Cara membaca
 
-- **` - disert`** di akhir nama berkas berarti sumber itu dikutip di Proposal Disertasi rev14. Kalimat yang mendukung kutipan diberi stabilo kuning. Arahkan kursor ke stabilo untuk melihat catatan kutipannya, misalnya "Dikutip di proposal disertasi rev14 sebagai (Gul & Leung, 2004)".
+- **` - disert`** di akhir nama berkas berarti sumber itu dikutip di Proposal Disertasi rev15. Catatan pada stabilo masih menyebut "rev14"; kutipannya sama di rev15. Kalimat yang mendukung kutipan diberi stabilo kuning. Arahkan kursor ke stabilo untuk melihat catatan kutipannya, misalnya "Dikutip di proposal disertasi rev14 sebagai (Gul & Leung, 2004)".
 - Berkas tanpa tanda tersebut ada di repo tetapi tidak dikutip di rev14.
 - Regulasi di `11_.../Ditandai/` sudah ditandai sebelumnya untuk penyusunan indeks; yang dikutip di rev14 diberi keterangan di tabel.
 - Pada beberapa sumber, stabilo hanya menandai judul atau abstrak, karena proposal mengutip sumber itu untuk topiknya secara umum.
@@ -16,7 +16,7 @@ Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, B
 
 ## Struktur folder
 
-- `00_Proposal_Disertasi/`: naskah induk Proposal Disertasi Bab I–III rev14 (26 Nov 2026), versi yang dipakai. Versi sebelumnya sudah tidak dipakai.
+- `00_Proposal_Disertasi/`: naskah induk Proposal Disertasi Bab I–III rev15 (27 Nov 2026), versi yang dipakai. Rev15 sama dengan rev14, kecuali kutipan Keijzer & Lafarre (2025) dihapus. Versi sebelumnya sudah tidak dipakai.
 - `00_Pedoman_dan_Panduan/`: Pedoman format disertasi PDIE 2018, panduan penelitian, dan lembar kerja.
 - `01_Filsafat_dan_Teori_Akuntansi_Positif/`: Bahan filsafat ilmu dan perdebatan teori akuntansi positif (Watts & Zimmerman, Chua, Christenson, Whittington, Tinker, Lukka, dll.).
 - `02_Teori_Agensi/`: Teori utama: sumber klasik teori agensi (Jensen & Meckling, Fama & Jensen, Eisenhardt, Morris, Healy & Palepu). Subfolder berisi kajian teori pengungkapan sukarela.
@@ -40,8 +40,8 @@ Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, B
 
 | Berkas | Status |
 |---|---|
-| Proposal_Disertasi_Bab_I-III_Tata_Kelola_AI_rev14.docx | Naskah induk (fix) |
-| Proposal_Disertasi_Bab_I-III_Tata_Kelola_AI_rev14.pdf | Naskah induk (fix) |
+| Proposal_Disertasi_Bab_I-III_Tata_Kelola_AI_rev15.docx | Naskah induk (fix) |
+| Proposal_Disertasi_Bab_I-III_Tata_Kelola_AI_rev15.pdf | Naskah induk (fix) |
 
 ### 00_Pedoman_dan_Panduan
 
@@ -177,7 +177,7 @@ Disusun 27 November 2026 dari repo Unggah-di-GDRIVE, Teori-Agensi, AI-Dis---y, B
 | Shengjing Yu - disert.pdf | Dikutip rev14: (Yu et al., 2025) |
 | Steve Kourabas - disert.pdf | Dikutip rev14: (Kourabas & Tsang, 2025) |
 | Steven De Haes - disert.pdf | Dikutip rev14: (De Haes et al., 2019) |
-| Titiaan Keijzer - disert.pdf | Dikutip rev14: (Keijzer & Lafarre, 2025) — dikeluarkan dari SLR (status Scopus Tilburg Law Review tidak terkonfirmasi); masih dikutip di proposal rev14 |
+| Titiaan Keijzer.pdf | Tidak dikutip — dihapus dari proposal rev15 karena status Scopus Tilburg Law Review tidak terkonfirmasi |
 | Yuan Feng - disert.pdf | Dikutip rev14: (Feng et al., 2024) |
 | Zheng Guohong - disert.pdf | Dikutip rev14: (Zheng et al., 2025) |
 | gul2004 - disert.pdf | Dikutip rev14: (Gul & Leung, 2004) |
